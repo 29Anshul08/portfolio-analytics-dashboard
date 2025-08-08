@@ -1,0 +1,92 @@
+[
+  {
+    "symbol": "RELIANCE",
+    "name": "Reliance Industries Ltd",
+    "quantity": 50,
+    "avgPrice": 2450.0,
+    "currentPrice": 2680.5,
+    "sector": "Energy",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "INFY",
+    "name": "Infosys Limited",
+    "quantity": 100,
+    "avgPrice": 1800.0,
+    "currentPrice": 2010.75,
+    "sector": "Technology",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "TCS",
+    "name": "Tata Consultancy Services",
+    "quantity": 40,
+    "avgPrice": 3200.0,
+    "currentPrice": 3350.0,
+    "sector": "Technology",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "HDFC",
+    "name": "HDFC Bank",
+    "quantity": 80,
+    "avgPrice": 1500.0,
+    "currentPrice": 1469.0,
+    "sector": "Banking",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "DRREDDY",
+    "name": "Dr. Reddy's Laboratories",
+    "quantity": 20,
+    "avgPrice": 5400.0,
+    "currentPrice": 6000.0,
+    "sector": "Healthcare",
+    "marketCap": "Mid"
+  },
+  {
+    "symbol": "LT",
+    "name": "Larsen & Toubro",
+    "quantity": 30,
+    "avgPrice": 2300.0,
+    "currentPrice": 2450.0,
+    "sector": "Engineering",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "SBIN",
+    "name": "State Bank of India",
+    "quantity": 60,
+    "avgPrice": 560.0,
+    "currentPrice": 620.0,
+    "sector": "Banking",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "AXISBANK",
+    "name": "Axis Bank",
+    "quantity": 40,
+    "avgPrice": 740.0,
+    "currentPrice": 780.0,
+    "sector": "Banking",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "BRITANNIA",
+    "name": "Britannia Industries",
+    "quantity": 10,
+    "avgPrice": 3800.0,
+    "currentPrice": 4100.0,
+    "sector": "Consumer",
+    "marketCap": "Large"
+  },
+  {
+    "symbol": "APLAPOLLO",
+    "name": "Apollo Hospitals",
+    "quantity": 15,
+    "avgPrice": 4100.0,
+    "currentPrice": 3950.0,
+    "sector": "Healthcare",
+    "marketCap": "Mid"
+  }
+]
